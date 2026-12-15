@@ -1,0 +1,42 @@
+{
+  "SICK-R": {
+    "pairs": 9927,
+    "scores": {
+      "raw": 0.7900229540685098,
+      "native": 0.7953697980164877,
+      "pca": 0.8104116983747447,
+      "dense": 0.8027676903405213
+    },
+    "vs_native": {
+      "estimate": 0.00739789232403365,
+      "ci_low": 0.005571562807071863,
+      "ci_high": 0.009257740852547427,
+      "confidence": 0.95,
+      "method": "paired_percentile_bootstrap_of_spearman_delta",
+      "resampling_unit": "sentence_pair",
+      "seed": 42,
+      "requested_resamples": 2000,
+      "valid_resamples": 2000
+    }
+  },
+  "BIOSSES": {
+    "pairs": 100,
+    "scores": {
+      "raw": 0.8454831203281398,
+      "native": 0.843705971400861,
+      "pca": 0.8698692181505964,
+      "dense": 0.8542182591232391
+    },
+    "vs_native": {
+      "estimate": 0.01051228772237811,
+      "ci_low": -0.013389307437297951,
+      "ci_high": 0.03814989466371589,
+      "confidence": 0.95,
+      "method": "paired_percentile_bootstrap_of_spearman_delta",
+      "resampling_unit": "sentence_pair",
+      "seed": 42,
+      "requested_resamples": 2000,
+      "valid_resamples": 2000
+    }
+  }
+}

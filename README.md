@@ -1,5 +1,7 @@
 # Frozen NGNN API Model
 
+**2026-12-16** [NGNN general encoder v2](v2/README.md) provides a dense projection and six task comparisons. The package and instructions below describe v1.
+
 **2026-09-16:** The inference-only Python library `ngnn-encoder` 0.1.0 is
 available on [PyPI](https://pypi.org/project/ngnn-encoder/0.1.0/).
 Install with `python -m pip install ngnn-encoder==0.1.0`.
